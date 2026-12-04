@@ -1,0 +1,436 @@
+pair_id,patient_id,text_a,text_b,label4,label,family
+P0001_X000,P0001,History of pneumonia,No pneumonia,ambiguous,0,dx_ambiguous
+P0001_X001,P0001,Diagnosis: urinary tract infection (as of 2026-04-24),Continues to have urinary tract infection,no_conflict,0,dx_consistent
+P0001_X002,P0001,Penicillin allergy (rash),Patient denies any allergy to penicillin,genuine_contradiction,1,allergy_genuine
+P0001_X003,P0001,Creatinine 0.9 mg/dL serum 2026-04-24 06:36,Creatinine 80 umol/L serum 2026-04-24 06:36,no_conflict,0,lab_unit
+P0001_X004,P0001,Metformin 1000 mg PO BID (as of 2026-04-24),Metformin 500 mg PO BID,ambiguous,0,med_missing_date
+P0001_X005,P0001,Sulfonamides allergy (hives),No known drug allergies,genuine_contradiction,1,allergy_nkda
+P0001_X006,P0001,History of pneumonia,Creatinine 80 umol/L serum 2026-04-24 06:36,no_conflict,0,irrelevant
+P0001_X007,P0001,Sulfonamides allergy (hives),No known drug allergies,no_conflict,0,irrelevant
+P0002_X000,P0002,Creatinine 1.2 mg/dL serum 2026-01-29 07:50,Creatinine 1.8 mg/dL 2026-01-29 07:50,ambiguous,0,lab_missing_specimen
+P0002_X001,P0002,Status post total knee replacement (2009),History of total knee replacement noted,no_conflict,0,proc_consistent
+P0002_X002,P0002,Furosemide 40 mg IV daily (as of 2026-01-29),Furosemide increased to 80 mg IV daily (as of 2026-01-31),legitimate_update,0,med_update
+P0002_X003,P0002,Hemoglobin 12.6 g/dL blood 2026-01-29 07:25,Hemoglobin 9.3 g/dL blood 2026-01-31 06:04,no_conflict,0,lab_time_change
+P0002_X004,P0002,Diagnosis: type 2 diabetes (as of 2026-01-29),Type 2 diabetes resolved (as of 2026-02-03),legitimate_update,0,dx_update
+P0002_X005,P0002,Penicillin allergy (rash),Penicillin allergy (rash) - avoid,no_conflict,0,allergy_consistent
+P0002_X006,P0002,Hemoglobin 12.6 g/dL blood 2026-01-29 07:25,Penicillin allergy (rash) - avoid,no_conflict,0,irrelevant
+P0002_X007,P0002,Penicillin allergy (rash),Creatinine 1.8 mg/dL 2026-01-29 07:50,no_conflict,0,irrelevant
+P0003_X000,P0003,Diagnosis: pneumonia (as of 2026-03-27),Pneumonia resolved (as of 2026-04-01),legitimate_update,0,dx_update
+P0003_X001,P0003,Diagnosis: acute kidney injury (as of 2026-03-27),Continues to have acute kidney injury,no_conflict,0,dx_consistent
+P0003_X002,P0003,Creatinine 0.6 mg/dL serum 2026-03-27 07:42,Creatinine 1.2 mg/dL serum 2026-03-29 07:09,no_conflict,0,lab_time_change
+P0003_X003,P0003,Status post cholecystectomy (2010),Denies prior cholecystectomy,genuine_contradiction,1,proc_genuine
+P0003_X004,P0003,Metformin 500 mg PO BID (as of 2026-03-27),Continue Metformin 500 mg PO BID (as of 2026-03-29),no_conflict,0,med_consistent
+P0003_X005,P0003,Creatinine 0.6 mg/dL serum 2026-03-27 07:42,Denies prior cholecystectomy,no_conflict,0,irrelevant
+P0004_X000,P0004,Morphine allergy (itching),No known drug allergies,genuine_contradiction,1,allergy_nkda
+P0004_X001,P0004,Metformin 500 mg PO BID (as of 2026-01-20),Metformin 1000 mg PO BID (as of 2026-01-20),genuine_contradiction,1,med_genuine
+P0004_X002,P0004,Codeine allergy (nausea),Codeine allergy (nausea) - avoid,no_conflict,0,allergy_consistent
+P0004_X003,P0004,Status post cholecystectomy (2017),Denies prior cholecystectomy,genuine_contradiction,1,proc_genuine
+P0004_X004,P0004,History of heart failure,No heart failure,ambiguous,0,dx_ambiguous
+P0004_X005,P0004,Diagnosis: hypertension (as of 2026-01-20),No evidence of hypertension (as of 2026-01-20),genuine_contradiction,1,dx_genuine
+P0005_X000,P0005,Warfarin 5 mg PO daily (as of 2026-03-10),Dose of warfarin decreased: now 2.5 mg PO daily (as of 2026-03-12),legitimate_update,0,med_update
+P0005_X001,P0005,Sulfonamides allergy (hives),No known allergy to sulfonamides,genuine_contradiction,1,allergy_genuine
+P0005_X002,P0005,Diagnosis: pneumonia (as of 2026-03-10),No evidence of pneumonia (as of 2026-03-10),genuine_contradiction,1,dx_genuine
+P0005_X003,P0005,Creatinine 1.5 mg/dL serum 2026-03-10 06:39,Creatinine 133 umol/L serum 2026-03-10 06:39,no_conflict,0,lab_unit
+P0005_X004,P0005,Metoprolol 25 mg PO BID (as of 2026-03-12),Metoprolol 100 mg PO BID,ambiguous,0,med_copied_forward
+P0005_X005,P0005,Diagnosis: atrial fibrillation (as of 2026-03-10),Atrial fibrillation resolved (as of 2026-03-15),legitimate_update,0,dx_update
+P0005_X006,P0005,No evidence of pneumonia (as of 2026-03-10),Metoprolol 100 mg PO BID,no_conflict,0,irrelevant
+P0006_X000,P0006,Amlodipine 2.5 mg PO daily (as of 2026-06-01),Dose of amlodipine increased: now 5 mg PO daily (as of 2026-06-03),legitimate_update,0,med_update
+P0006_X001,P0006,Diagnosis: acute kidney injury (as of 2026-06-01),Continues to have acute kidney injury,no_conflict,0,dx_consistent
+P0006_X002,P0006,Metformin 500 mg PO BID (as of 2026-06-03),Metformin 1000 mg PO BID,ambiguous,0,med_copied_forward
+P0006_X003,P0006,Warfarin 5 mg PO daily (as of 2026-06-01),Continue Warfarin 5 mg PO daily (as of 2026-06-03),no_conflict,0,med_consistent
+P0006_X004,P0006,Sulfonamides allergy (hives),No known drug allergies,genuine_contradiction,1,allergy_nkda
+P0006_X005,P0006,Codeine allergy (nausea),No known allergy to codeine,genuine_contradiction,1,allergy_genuine
+P0006_X006,P0006,Sulfonamides allergy (hives),Metformin 500 mg PO BID (as of 2026-06-03),no_conflict,0,irrelevant
+P0006_X007,P0006,No known allergy to codeine,Amlodipine 2.5 mg PO daily (as of 2026-06-01),no_conflict,0,irrelevant
+P0006_X008,P0006,Metformin 1000 mg PO BID,Sulfonamides allergy (hives),no_conflict,0,irrelevant
+P0007_X000,P0007,Warfarin 5 mg PO daily (as of 2026-01-09),Warfarin 7.5 mg PO daily,ambiguous,0,med_copied_forward
+P0007_X001,P0007,Metoprolol 50 mg PO BID (as of 2026-01-07),Metoprolol increased to 100 mg PO BID (as of 2026-01-09),legitimate_update,0,med_update
+P0007_X002,P0007,Diagnosis: type 2 diabetes (as of 2026-01-07),Type 2 diabetes resolved (as of 2026-01-12),legitimate_update,0,dx_update
+P0007_X003,P0007,Atorvastatin 40 mg PO nightly (as of 2026-01-07),Atorvastatin 10 mg PO nightly,ambiguous,0,med_missing_date
+P0007_X004,P0007,Furosemide 20 mg IV daily (as of 2026-01-07),Continue Furosemide 20 mg IV daily (as of 2026-01-09),no_conflict,0,med_consistent
+P0007_X005,P0007,Type 2 diabetes resolved (as of 2026-01-12),Continue Furosemide 20 mg IV daily (as of 2026-01-09),no_conflict,0,irrelevant
+P0007_X006,P0007,Metoprolol increased to 100 mg PO BID (as of 2026-01-09),Furosemide 20 mg IV daily (as of 2026-01-07),no_conflict,0,irrelevant
+P0007_X007,P0007,Atorvastatin 40 mg PO nightly (as of 2026-01-07),Warfarin 5 mg PO daily (as of 2026-01-09),no_conflict,0,irrelevant
+P0008_X000,P0008,Status post total knee replacement (2013),History of total knee replacement noted,no_conflict,0,proc_consistent
+P0008_X001,P0008,Lisinopril 20 mg PO daily (as of 2026-06-28),Lisinopril 10 mg PO daily,ambiguous,0,med_missing_date
+P0008_X002,P0008,Amlodipine 10 mg PO daily (as of 2026-06-28),Amlodipine decreased to 5 mg PO daily (as of 2026-06-30),legitimate_update,0,med_update
+P0008_X003,P0008,Glucose 103.7 mg/dL serum 2026-06-28 07:24,Glucose 62.2 mg/dL 2026-06-28 07:24,ambiguous,0,lab_missing_specimen
+P0008_X004,P0008,Diagnosis: type 2 diabetes (as of 2026-06-28),Type 2 diabetes resolved (as of 2026-07-03),legitimate_update,0,dx_update
+P0008_X005,P0008,Diagnosis: urinary tract infection (as of 2026-06-28),Continues to have urinary tract infection,no_conflict,0,dx_consistent
+P0008_X006,P0008,Glucose 62.2 mg/dL 2026-06-28 07:24,Amlodipine 10 mg PO daily (as of 2026-06-28),no_conflict,0,irrelevant
+P0008_X007,P0008,Type 2 diabetes resolved (as of 2026-07-03),Lisinopril 10 mg PO daily,no_conflict,0,irrelevant
+P0008_X008,P0008,Diagnosis: type 2 diabetes (as of 2026-06-28),Continues to have urinary tract infection,no_conflict,0,irrelevant
+P0009_X000,P0009,Diagnosis: heart failure (as of 2026-05-22),Heart failure resolved (as of 2026-05-27),legitimate_update,0,dx_update
+P0009_X001,P0009,Glucose 83.8 mg/dL serum 2026-05-22 06:18,Glucose 150.8 mg/dL serum 2026-05-22 06:18,genuine_contradiction,1,lab_genuine
+P0009_X002,P0009,Creatinine 1.4 mg/dL serum 2026-05-22 07:25,Creatinine 124 umol/L serum 2026-05-22 07:25,no_conflict,0,lab_unit
+P0009_X003,P0009,Codeine allergy (nausea),No known allergy to codeine,genuine_contradiction,1,allergy_genuine
+P0009_X004,P0009,Hemoglobin 13.9 g/dL blood 2026-05-22 06:53,Hemoglobin 8.3 g/dL 2026-05-22 06:53,ambiguous,0,lab_missing_specimen
+P0009_X005,P0009,Carvedilol 6.25 mg PO BID (as of 2026-05-22),Continue Carvedilol 6.25 mg PO BID (as of 2026-05-24),no_conflict,0,med_consistent
+P0009_X006,P0009,Carvedilol 6.25 mg PO BID (as of 2026-05-22),Hemoglobin 8.3 g/dL 2026-05-22 06:53,no_conflict,0,irrelevant
+P0009_X007,P0009,Diagnosis: heart failure (as of 2026-05-22),Glucose 150.8 mg/dL serum 2026-05-22 06:18,no_conflict,0,irrelevant
+P0010_X000,P0010,Lisinopril 5 mg PO daily (as of 2026-03-08),Lisinopril 10 mg PO daily,ambiguous,0,med_missing_date
+P0010_X001,P0010,Cephalexin allergy (rash),Cephalexin allergy (rash) - avoid,no_conflict,0,allergy_consistent
+P0010_X002,P0010,Creatinine 1.8 mg/dL serum 2026-03-08 06:27,Creatinine 2.7 mg/dL 2026-03-08 06:27,ambiguous,0,lab_missing_specimen
+P0010_X003,P0010,Diagnosis: hypertension (as of 2026-03-08),Hypertension resolved (as of 2026-03-13),legitimate_update,0,dx_update
+P0010_X004,P0010,Status post total knee replacement (2006),History of total knee replacement noted,no_conflict,0,proc_consistent
+P0010_X005,P0010,History of type 2 diabetes,No type 2 diabetes,ambiguous,0,dx_ambiguous
+P0010_X006,P0010,Creatinine 2.7 mg/dL 2026-03-08 06:27,Cephalexin allergy (rash),no_conflict,0,irrelevant
+P0010_X007,P0010,No type 2 diabetes,Hypertension resolved (as of 2026-03-13),no_conflict,0,irrelevant
+P0011_X000,P0011,Penicillin allergy (rash),Penicillin allergy (rash) - avoid,no_conflict,0,allergy_consistent
+P0011_X001,P0011,Metoprolol 25 mg PO BID (as of 2026-01-15),Metoprolol increased to 100 mg PO BID (as of 2026-01-17),legitimate_update,0,med_update
+P0011_X002,P0011,Sodium 128.5 mmol/L serum 2026-01-15 06:15,Sodium 77.1 mmol/L 2026-01-15 06:15,ambiguous,0,lab_missing_specimen
+P0011_X003,P0011,Creatinine 2.0 mg/dL serum 2026-01-15 06:00,Creatinine 177 umol/L serum 2026-01-15 06:00,no_conflict,0,lab_unit
+P0011_X004,P0011,Metformin 1000 mg PO BID (as of 2026-01-15),Metformin 850 mg PO BID,ambiguous,0,med_missing_date
+P0011_X005,P0011,Diagnosis: acute kidney injury (as of 2026-01-15),Acute kidney injury resolved (as of 2026-01-20),legitimate_update,0,dx_update
+P0011_X006,P0011,Sodium 128.5 mmol/L serum 2026-01-15 06:15,Metformin 850 mg PO BID,no_conflict,0,irrelevant
+P0012_X000,P0012,Sodium 134.8 mmol/L serum 2026-07-05 06:17,Sodium 242.6 mmol/L serum 2026-07-05 06:17,genuine_contradiction,1,lab_genuine
+P0012_X001,P0012,Metformin 1000 mg PO BID (as of 2026-07-05),Metformin 500 mg PO BID (as of 2026-07-05),genuine_contradiction,1,med_genuine
+P0012_X002,P0012,Creatinine 1.3 mg/dL serum 2026-07-05 07:35,Creatinine 115 umol/L serum 2026-07-05 07:35,no_conflict,0,lab_unit
+P0012_X003,P0012,Atorvastatin 10 mg PO nightly (as of 2026-07-07),Atorvastatin 80 mg PO nightly,ambiguous,0,med_copied_forward
+P0012_X004,P0012,Warfarin 5 mg PO daily (as of 2026-07-05),Warfarin 7.5 mg PO daily,ambiguous,0,med_missing_date
+P0012_X005,P0012,Penicillin allergy (rash),Patient denies any allergy to penicillin,genuine_contradiction,1,allergy_genuine
+P0012_X006,P0012,Metformin 500 mg PO BID (as of 2026-07-05),Penicillin allergy (rash),no_conflict,0,irrelevant
+P0013_X000,P0013,Amlodipine 5 mg PO daily (as of 2026-03-20),Continue Amlodipine 5 mg PO daily (as of 2026-03-22),no_conflict,0,med_consistent
+P0013_X001,P0013,Warfarin 7.5 mg PO daily (as of 2026-03-20),Warfarin 5 mg PO daily,ambiguous,0,med_missing_date
+P0013_X002,P0013,Diagnosis: type 2 diabetes (as of 2026-03-20),Type 2 diabetes resolved (as of 2026-03-25),legitimate_update,0,dx_update
+P0013_X003,P0013,Creatinine 0.9 mg/dL serum 2026-03-20 07:29,Creatinine 0.5 mg/dL serum 2026-03-20 07:29,genuine_contradiction,1,lab_genuine
+P0013_X004,P0013,Cephalexin allergy (rash),Cephalexin allergy (rash) - avoid,no_conflict,0,allergy_consistent
+P0013_X005,P0013,Potassium 5.2 mmol/L serum 2026-03-20 07:27,Potassium 3.1 mmol/L 2026-03-20 07:27,ambiguous,0,lab_missing_specimen
+P0013_X006,P0013,Amlodipine 5 mg PO daily (as of 2026-03-20),Cephalexin allergy (rash) - avoid,no_conflict,0,irrelevant
+P0014_X000,P0014,Creatinine 2.7 mg/dL serum 2026-05-01 06:48,Creatinine 239 umol/L serum 2026-05-01 06:48,no_conflict,0,lab_unit
+P0014_X001,P0014,Furosemide 20 mg IV daily (as of 2026-05-01),Dose of furosemide increased: now 40 mg IV daily (as of 2026-05-03),legitimate_update,0,med_update
+P0014_X002,P0014,History of hypertension,No hypertension,ambiguous,0,dx_ambiguous
+P0014_X003,P0014,Diagnosis: atrial fibrillation (as of 2026-05-01),Atrial fibrillation resolved (as of 2026-05-06),legitimate_update,0,dx_update
+P0014_X004,P0014,Warfarin 5 mg PO daily (as of 2026-05-01),Warfarin 2.5 mg PO daily,ambiguous,0,med_missing_date
+P0014_X005,P0014,Creatinine 2.7 mg/dL serum 2026-05-01 06:48,Warfarin 2.5 mg PO daily,no_conflict,0,irrelevant
+P0015_X000,P0015,Atorvastatin 40 mg PO nightly (as of 2026-06-18),Atorvastatin 80 mg PO nightly,ambiguous,0,med_copied_forward
+P0015_X001,P0015,Diagnosis: heart failure (as of 2026-06-16),Continues to have heart failure,no_conflict,0,dx_consistent
+P0015_X002,P0015,Sodium 142.6 mmol/L serum 2026-06-16 07:33,Sodium 213.9 mmol/L 2026-06-16 07:33,ambiguous,0,lab_missing_specimen
+P0015_X003,P0015,Sulfonamides allergy (hives),No known allergy to sulfonamides,genuine_contradiction,1,allergy_genuine
+P0015_X004,P0015,Furosemide 20 mg IV daily (as of 2026-06-16),Furosemide 40 mg IV daily,ambiguous,0,med_missing_date
+P0015_X005,P0015,Hemoglobin 12.7 g/dL blood 2026-06-16 06:17,Hemoglobin 7.6 g/dL blood 2026-06-16 06:17,genuine_contradiction,1,lab_genuine
+P0016_X000,P0016,Sodium 131.5 mmol/L serum 2026-06-29 07:45,Sodium 210.4 mmol/L serum 2026-06-29 07:45,genuine_contradiction,1,lab_genuine
+P0016_X001,P0016,Diagnosis: atrial fibrillation (as of 2026-06-29),No evidence of atrial fibrillation (as of 2026-06-29),genuine_contradiction,1,dx_genuine
+P0016_X002,P0016,Atorvastatin 20 mg PO nightly (as of 2026-06-29),Atorvastatin increased to 40 mg PO nightly (as of 2026-07-01),legitimate_update,0,med_update
+P0016_X003,P0016,Amlodipine 10 mg PO daily (as of 2026-06-29),Amlodipine 2.5 mg PO daily (as of 2026-06-29),genuine_contradiction,1,med_genuine
+P0016_X004,P0016,Creatinine 2.4 mg/dL serum 2026-06-29 06:43,Creatinine 1.4 mg/dL 2026-06-29 06:43,ambiguous,0,lab_missing_specimen
+P0016_X005,P0016,Cephalexin allergy (rash),Patient denies any allergy to cephalexin,genuine_contradiction,1,allergy_genuine
+P0016_X006,P0016,Patient denies any allergy to cephalexin,Amlodipine 10 mg PO daily (as of 2026-06-29),no_conflict,0,irrelevant
+P0017_X000,P0017,Sulfonamides allergy (hives),No known allergy to sulfonamides,genuine_contradiction,1,allergy_genuine
+P0017_X001,P0017,Metoprolol 50 mg PO BID (as of 2026-06-24),Metoprolol 25 mg PO BID,ambiguous,0,med_missing_date
+P0017_X002,P0017,Creatinine 1.1 mg/dL serum 2026-06-24 06:10,Creatinine 97 umol/L serum 2026-06-24 06:10,no_conflict,0,lab_unit
+P0017_X003,P0017,Warfarin 2.5 mg PO daily (as of 2026-06-24),Warfarin increased to 5 mg PO daily (as of 2026-06-26),legitimate_update,0,med_update
+P0017_X004,P0017,Hemoglobin 7.0 g/dL blood 2026-06-24 06:23,Hemoglobin 10.5 g/dL 2026-06-24 06:23,ambiguous,0,lab_missing_specimen
+P0017_X005,P0017,Metformin 1000 mg PO BID (as of 2026-06-26),Metformin 850 mg PO BID,ambiguous,0,med_copied_forward
+P0018_X000,P0018,Potassium 4.7 mmol/L serum 2026-04-05 07:58,Potassium 2.4 mmol/L serum 2026-04-05 07:58,genuine_contradiction,1,lab_genuine
+P0018_X001,P0018,Diagnosis: hypertension (as of 2026-04-05),No evidence of hypertension (as of 2026-04-05),genuine_contradiction,1,dx_genuine
+P0018_X002,P0018,Metoprolol 25 mg PO BID (as of 2026-04-05),Dose of metoprolol increased: now 50 mg PO BID (as of 2026-04-07),legitimate_update,0,med_update
+P0018_X003,P0018,History of heart failure,No heart failure,ambiguous,0,dx_ambiguous
+P0018_X004,P0018,Warfarin 2.5 mg PO daily (as of 2026-04-05),Warfarin 7.5 mg PO daily,ambiguous,0,med_missing_date
+P0018_X005,P0018,Sodium 140.4 mmol/L serum 2026-04-05 07:51,Sodium 145.5 mmol/L serum 2026-04-07 07:13,no_conflict,0,lab_time_change
+P0018_X006,P0018,Dose of metoprolol increased: now 50 mg PO BID (as of 2026-04-07),Potassium 4.7 mmol/L serum 2026-04-05 07:58,no_conflict,0,irrelevant
+P0018_X007,P0018,Potassium 2.4 mmol/L serum 2026-04-05 07:58,Diagnosis: hypertension (as of 2026-04-05),no_conflict,0,irrelevant
+P0019_X000,P0019,Sodium 140.7 mmol/L serum 2026-02-14 07:28,Sodium 225.1 mmol/L serum 2026-02-14 07:28,genuine_contradiction,1,lab_genuine
+P0019_X001,P0019,Status post hernia repair (2014),Denies prior hernia repair,genuine_contradiction,1,proc_genuine
+P0019_X002,P0019,Diagnosis: type 2 diabetes (as of 2026-02-14),Type 2 diabetes resolved (as of 2026-02-19),legitimate_update,0,dx_update
+P0019_X003,P0019,Diagnosis: heart failure (as of 2026-02-14),Continues to have heart failure,no_conflict,0,dx_consistent
+P0019_X004,P0019,Penicillin allergy (rash),Penicillin allergy (rash) - avoid,no_conflict,0,allergy_consistent
+P0019_X005,P0019,History of pneumonia,No pneumonia,ambiguous,0,dx_ambiguous
+P0019_X006,P0019,Denies prior hernia repair,Sodium 140.7 mmol/L serum 2026-02-14 07:28,no_conflict,0,irrelevant
+P0019_X007,P0019,Penicillin allergy (rash),Sodium 225.1 mmol/L serum 2026-02-14 07:28,no_conflict,0,irrelevant
+P0020_X000,P0020,Furosemide 40 mg IV daily (as of 2026-06-30),Furosemide 20 mg IV daily,ambiguous,0,med_missing_date
+P0020_X001,P0020,Warfarin 2.5 mg PO daily (as of 2026-06-30),Dose of warfarin increased: now 5 mg PO daily (as of 2026-07-02),legitimate_update,0,med_update
+P0020_X002,P0020,Lisinopril 5 mg PO daily (as of 2026-06-30),Lisinopril 10 mg PO daily (as of 2026-06-30),genuine_contradiction,1,med_genuine
+P0020_X003,P0020,Creatinine 2.3 mg/dL serum 2026-06-30 06:01,Creatinine 203 umol/L serum 2026-06-30 06:01,no_conflict,0,lab_unit
+P0020_X004,P0020,Diagnosis: heart failure (as of 2026-06-30),Heart failure resolved (as of 2026-07-05),legitimate_update,0,dx_update
+P0020_X005,P0020,Creatinine 2.3 mg/dL serum 2026-06-30 06:01,Dose of warfarin increased: now 5 mg PO daily (as of 2026-07-02),no_conflict,0,irrelevant
+P0020_X006,P0020,Dose of warfarin increased: now 5 mg PO daily (as of 2026-07-02),Diagnosis: heart failure (as of 2026-06-30),no_conflict,0,irrelevant
+P0021_X000,P0021,Glucose 176.6 mg/dL serum 2026-05-20 06:24,Glucose 264.9 mg/dL 2026-05-20 06:24,ambiguous,0,lab_missing_specimen
+P0021_X001,P0021,Metoprolol 50 mg PO BID (as of 2026-05-22),Metoprolol 100 mg PO BID,ambiguous,0,med_copied_forward
+P0021_X002,P0021,Diagnosis: urinary tract infection (as of 2026-05-20),No evidence of urinary tract infection (as of 2026-05-20),genuine_contradiction,1,dx_genuine
+P0021_X003,P0021,Warfarin 5 mg PO daily (as of 2026-05-20),Warfarin 2.5 mg PO daily,ambiguous,0,med_missing_date
+P0021_X004,P0021,Amlodipine 10 mg PO daily (as of 2026-05-20),Amlodipine decreased to 2.5 mg PO daily (as of 2026-05-22),legitimate_update,0,med_update
+P0021_X005,P0021,Creatinine 1.2 mg/dL serum 2026-05-20 07:26,Creatinine 1.8 mg/dL serum 2026-05-22 06:09,no_conflict,0,lab_time_change
+P0021_X006,P0021,Amlodipine decreased to 2.5 mg PO daily (as of 2026-05-22),Metoprolol 100 mg PO BID,no_conflict,0,irrelevant
+P0021_X007,P0021,Amlodipine decreased to 2.5 mg PO daily (as of 2026-05-22),Warfarin 5 mg PO daily (as of 2026-05-20),no_conflict,0,irrelevant
+P0021_X008,P0021,Warfarin 2.5 mg PO daily,Creatinine 1.2 mg/dL serum 2026-05-20 07:26,no_conflict,0,irrelevant
+P0022_X000,P0022,Amlodipine 5 mg PO daily (as of 2026-04-17),Amlodipine 2.5 mg PO daily,ambiguous,0,med_copied_forward
+P0022_X001,P0022,Status post appendectomy (2009),History of appendectomy noted,no_conflict,0,proc_consistent
+P0022_X002,P0022,Creatinine 1.0 mg/dL serum 2026-04-15 07:53,Creatinine 88 umol/L serum 2026-04-15 07:53,no_conflict,0,lab_unit
+P0022_X003,P0022,Status post cholecystectomy (2017),Denies prior cholecystectomy,genuine_contradiction,1,proc_genuine
+P0022_X004,P0022,Metformin 500 mg PO BID (as of 2026-04-15),Metformin 1000 mg PO BID,ambiguous,0,med_missing_date
+P0022_X005,P0022,Glucose 145.0 mg/dL serum 2026-04-15 07:14,Glucose 80.5 mg/dL serum 2026-04-17 06:08,no_conflict,0,lab_time_change
+P0022_X006,P0022,Amlodipine 2.5 mg PO daily,Status post appendectomy (2009),no_conflict,0,irrelevant
+P0022_X007,P0022,Status post cholecystectomy (2017),Amlodipine 5 mg PO daily (as of 2026-04-17),no_conflict,0,irrelevant
+P0023_X000,P0023,Morphine allergy (itching),No known drug allergies,genuine_contradiction,1,allergy_nkda
+P0023_X001,P0023,Cephalexin allergy (rash),Cephalexin allergy (rash) - avoid,no_conflict,0,allergy_consistent
+P0023_X002,P0023,Warfarin 7.5 mg PO daily (as of 2026-03-10),Warfarin decreased to 2.5 mg PO daily (as of 2026-03-12),legitimate_update,0,med_update
+P0023_X003,P0023,Diagnosis: hypertension (as of 2026-03-10),Hypertension resolved (as of 2026-03-15),legitimate_update,0,dx_update
+P0023_X004,P0023,Metformin 850 mg PO BID (as of 2026-03-12),Metformin 500 mg PO BID,ambiguous,0,med_copied_forward
+P0023_X005,P0023,Morphine allergy (itching),Metformin 850 mg PO BID (as of 2026-03-12),no_conflict,0,irrelevant
+P0024_X000,P0024,Creatinine 1.5 mg/dL serum 2026-05-22 06:56,Creatinine 133 umol/L serum 2026-05-22 06:56,no_conflict,0,lab_unit
+P0024_X001,P0024,Glucose 221.2 mg/dL serum 2026-05-22 06:10,Glucose 81.7 mg/dL serum 2026-05-24 07:59,no_conflict,0,lab_time_change
+P0024_X002,P0024,Amlodipine 10 mg PO daily (as of 2026-05-24),Amlodipine 2.5 mg PO daily,ambiguous,0,med_copied_forward
+P0024_X003,P0024,Diagnosis: atrial fibrillation (as of 2026-05-22),No evidence of atrial fibrillation (as of 2026-05-22),genuine_contradiction,1,dx_genuine
+P0024_X004,P0024,Status post hernia repair (2016),Denies prior hernia repair,genuine_contradiction,1,proc_genuine
+P0024_X005,P0024,Penicillin allergy (rash),Penicillin allergy (rash) - avoid,no_conflict,0,allergy_consistent
+P0024_X006,P0024,Creatinine 1.5 mg/dL serum 2026-05-22 06:56,Glucose 81.7 mg/dL serum 2026-05-24 07:59,no_conflict,0,irrelevant
+P0025_X000,P0025,Metoprolol 25 mg PO BID (as of 2026-06-04),Dose of metoprolol increased: now 100 mg PO BID (as of 2026-06-06),legitimate_update,0,med_update
+P0025_X001,P0025,Status post hernia repair (2013),History of hernia repair noted,no_conflict,0,proc_consistent
+P0025_X002,P0025,Hemoglobin 11.4 g/dL blood 2026-06-04 07:31,Hemoglobin 9.6 g/dL blood 2026-06-06 06:57,no_conflict,0,lab_time_change
+P0025_X003,P0025,Diagnosis: type 2 diabetes (as of 2026-06-04),Type 2 diabetes resolved (as of 2026-06-09),legitimate_update,0,dx_update
+P0025_X004,P0025,Creatinine 1.3 mg/dL serum 2026-06-04 06:18,Creatinine 115 umol/L serum 2026-06-04 06:18,no_conflict,0,lab_unit
+P0025_X005,P0025,Amlodipine 5 mg PO daily (as of 2026-06-04),Continue Amlodipine 5 mg PO daily (as of 2026-06-06),no_conflict,0,med_consistent
+P0026_X000,P0026,Creatinine 1.1 mg/dL serum 2026-03-18 07:44,Creatinine 97 umol/L serum 2026-03-18 07:44,no_conflict,0,lab_unit
+P0026_X001,P0026,Status post cholecystectomy (2009),History of cholecystectomy noted,no_conflict,0,proc_consistent
+P0026_X002,P0026,Metoprolol 25 mg PO BID (as of 2026-03-18),Metoprolol increased to 100 mg PO BID (as of 2026-03-20),legitimate_update,0,med_update
+P0026_X003,P0026,Diagnosis: urinary tract infection (as of 2026-03-18),Urinary tract infection resolved (as of 2026-03-23),legitimate_update,0,dx_update
+P0026_X004,P0026,Diagnosis: atrial fibrillation (as of 2026-03-18),Continues to have atrial fibrillation,no_conflict,0,dx_consistent
+P0026_X005,P0026,Lisinopril 5 mg PO daily (as of 2026-03-20),Lisinopril 10 mg PO daily,ambiguous,0,med_copied_forward
+P0026_X006,P0026,Status post cholecystectomy (2009),Lisinopril 10 mg PO daily,no_conflict,0,irrelevant
+P0027_X000,P0027,Furosemide 40 mg IV daily (as of 2026-05-12),Furosemide increased to 80 mg IV daily (as of 2026-05-14),legitimate_update,0,med_update
+P0027_X001,P0027,Metformin 1000 mg PO BID (as of 2026-05-12),Continue Metformin 1000 mg PO BID (as of 2026-05-14),no_conflict,0,med_consistent
+P0027_X002,P0027,Lisinopril 20 mg PO daily (as of 2026-05-12),Lisinopril 5 mg PO daily (as of 2026-05-12),genuine_contradiction,1,med_genuine
+P0027_X003,P0027,Status post hernia repair (2021),Denies prior hernia repair,genuine_contradiction,1,proc_genuine
+P0027_X004,P0027,Metoprolol 50 mg PO BID (as of 2026-05-12),Metoprolol 25 mg PO BID,ambiguous,0,med_missing_date
+P0027_X005,P0027,Diagnosis: atrial fibrillation (as of 2026-05-12),Atrial fibrillation resolved (as of 2026-05-17),legitimate_update,0,dx_update
+P0027_X006,P0027,Diagnosis: atrial fibrillation (as of 2026-05-12),Lisinopril 5 mg PO daily (as of 2026-05-12),no_conflict,0,irrelevant
+P0027_X007,P0027,Furosemide 40 mg IV daily (as of 2026-05-12),Lisinopril 5 mg PO daily (as of 2026-05-12),no_conflict,0,irrelevant
+P0028_X000,P0028,Diagnosis: type 2 diabetes (as of 2026-03-09),Type 2 diabetes resolved (as of 2026-03-14),legitimate_update,0,dx_update
+P0028_X001,P0028,Metoprolol 25 mg PO BID (as of 2026-03-09),Metoprolol increased to 50 mg PO BID (as of 2026-03-11),legitimate_update,0,med_update
+P0028_X002,P0028,Status post cholecystectomy (2016),Denies prior cholecystectomy,genuine_contradiction,1,proc_genuine
+P0028_X003,P0028,Warfarin 2.5 mg PO daily (as of 2026-03-09),Warfarin 5 mg PO daily,ambiguous,0,med_missing_date
+P0028_X004,P0028,Glucose 153.1 mg/dL serum 2026-03-09 06:49,Glucose 91.9 mg/dL 2026-03-09 06:49,ambiguous,0,lab_missing_specimen
+P0028_X005,P0028,Warfarin 2.5 mg PO daily (as of 2026-03-09),Denies prior cholecystectomy,no_conflict,0,irrelevant
+P0028_X006,P0028,Metoprolol 25 mg PO BID (as of 2026-03-09),Denies prior cholecystectomy,no_conflict,0,irrelevant
+P0028_X007,P0028,Glucose 91.9 mg/dL 2026-03-09 06:49,Type 2 diabetes resolved (as of 2026-03-14),no_conflict,0,irrelevant
+P0029_X000,P0029,Glucose 104.2 mg/dL serum 2026-04-03 06:45,Glucose 156.3 mg/dL 2026-04-03 06:45,ambiguous,0,lab_missing_specimen
+P0029_X001,P0029,Creatinine 1.8 mg/dL serum 2026-04-03 07:03,Creatinine 3.2 mg/dL serum 2026-04-03 07:03,genuine_contradiction,1,lab_genuine
+P0029_X002,P0029,Diagnosis: type 2 diabetes (as of 2026-04-03),No evidence of type 2 diabetes (as of 2026-04-03),genuine_contradiction,1,dx_genuine
+P0029_X003,P0029,Lisinopril 5 mg PO daily (as of 2026-04-03),Lisinopril 20 mg PO daily,ambiguous,0,med_missing_date
+P0029_X004,P0029,Potassium 5.4 mmol/L serum 2026-04-03 07:51,Potassium 5.8 mmol/L serum 2026-04-05 06:10,no_conflict,0,lab_time_change
+P0029_X005,P0029,History of hypertension,No hypertension,ambiguous,0,dx_ambiguous
+P0029_X006,P0029,Glucose 104.2 mg/dL serum 2026-04-03 06:45,Lisinopril 20 mg PO daily,no_conflict,0,irrelevant
+P0029_X007,P0029,Diagnosis: type 2 diabetes (as of 2026-04-03),Lisinopril 20 mg PO daily,no_conflict,0,irrelevant
+P0030_X000,P0030,Codeine allergy (nausea),No known drug allergies,genuine_contradiction,1,allergy_nkda
+P0030_X001,P0030,Hemoglobin 13.1 g/dL blood 2026-05-15 07:43,Hemoglobin 7.9 g/dL blood 2026-05-15 07:43,genuine_contradiction,1,lab_genuine
+P0030_X002,P0030,Metformin 1000 mg PO BID (as of 2026-05-15),Dose of metformin decreased: now 850 mg PO BID (as of 2026-05-17),legitimate_update,0,med_update
+P0030_X003,P0030,Cephalexin allergy (rash),Patient denies any allergy to cephalexin,genuine_contradiction,1,allergy_genuine
+P0030_X004,P0030,Potassium 3.4 mmol/L serum 2026-05-15 06:14,Potassium 2.0 mmol/L 2026-05-15 06:14,ambiguous,0,lab_missing_specimen
+P0030_X005,P0030,History of hypertension,No hypertension,ambiguous,0,dx_ambiguous
+P0030_X006,P0030,Dose of metformin decreased: now 850 mg PO BID (as of 2026-05-17),Cephalexin allergy (rash),no_conflict,0,irrelevant
+P0031_X000,P0031,Creatinine 1.4 mg/dL serum 2026-07-14 07:54,Creatinine 124 umol/L serum 2026-07-14 07:54,no_conflict,0,lab_unit
+P0031_X001,P0031,History of acute kidney injury,No acute kidney injury,ambiguous,0,dx_ambiguous
+P0031_X002,P0031,Lisinopril 5 mg PO daily (as of 2026-07-14),Dose of lisinopril increased: now 20 mg PO daily (as of 2026-07-16),legitimate_update,0,med_update
+P0031_X003,P0031,Diagnosis: pneumonia (as of 2026-07-14),Pneumonia resolved (as of 2026-07-19),legitimate_update,0,dx_update
+P0031_X004,P0031,Status post hernia repair (2014),History of hernia repair noted,no_conflict,0,proc_consistent
+P0031_X005,P0031,Lisinopril 5 mg PO daily (as of 2026-07-14),Pneumonia resolved (as of 2026-07-19),no_conflict,0,irrelevant
+P0031_X006,P0031,Diagnosis: pneumonia (as of 2026-07-14),History of hernia repair noted,no_conflict,0,irrelevant
+P0032_X000,P0032,Diagnosis: acute kidney injury (as of 2026-04-10),Acute kidney injury resolved (as of 2026-04-15),legitimate_update,0,dx_update
+P0032_X001,P0032,Potassium 5.6 mmol/L serum 2026-04-10 07:38,Potassium 3.0 mmol/L serum 2026-04-12 06:06,no_conflict,0,lab_time_change
+P0032_X002,P0032,Glucose 97.7 mg/dL serum 2026-04-10 07:24,Glucose 58.6 mg/dL serum 2026-04-10 07:24,genuine_contradiction,1,lab_genuine
+P0032_X003,P0032,Carvedilol 6.25 mg PO BID (as of 2026-04-10),Carvedilol increased to 12.5 mg PO BID (as of 2026-04-12),legitimate_update,0,med_update
+P0032_X004,P0032,History of pneumonia,No pneumonia,ambiguous,0,dx_ambiguous
+P0032_X005,P0032,Hemoglobin 10.9 g/dL blood 2026-04-10 06:48,Hemoglobin 6.5 g/dL 2026-04-10 06:48,ambiguous,0,lab_missing_specimen
+P0032_X006,P0032,Acute kidney injury resolved (as of 2026-04-15),Carvedilol increased to 12.5 mg PO BID (as of 2026-04-12),no_conflict,0,irrelevant
+P0032_X007,P0032,Diagnosis: acute kidney injury (as of 2026-04-10),Potassium 3.0 mmol/L serum 2026-04-12 06:06,no_conflict,0,irrelevant
+P0033_X000,P0033,Morphine allergy (itching),No known drug allergies,genuine_contradiction,1,allergy_nkda
+P0033_X001,P0033,Furosemide 80 mg IV daily (as of 2026-04-02),Furosemide 40 mg IV daily (as of 2026-04-02),genuine_contradiction,1,med_genuine
+P0033_X002,P0033,Diagnosis: hypertension (as of 2026-04-02),Hypertension resolved (as of 2026-04-07),legitimate_update,0,dx_update
+P0033_X003,P0033,Metoprolol 100 mg PO BID (as of 2026-04-02),Metoprolol decreased to 50 mg PO BID (as of 2026-04-04),legitimate_update,0,med_update
+P0033_X004,P0033,Status post hernia repair (2010),History of hernia repair noted,no_conflict,0,proc_consistent
+P0033_X005,P0033,Cephalexin allergy (rash),No known allergy to cephalexin,genuine_contradiction,1,allergy_genuine
+P0033_X006,P0033,Metoprolol decreased to 50 mg PO BID (as of 2026-04-04),Furosemide 80 mg IV daily (as of 2026-04-02),no_conflict,0,irrelevant
+P0033_X007,P0033,Metoprolol decreased to 50 mg PO BID (as of 2026-04-04),Cephalexin allergy (rash),no_conflict,0,irrelevant
+P0034_X000,P0034,Metoprolol 50 mg PO BID (as of 2026-07-09),Continue Metoprolol 50 mg PO BID (as of 2026-07-11),no_conflict,0,med_consistent
+P0034_X001,P0034,Status post hernia repair (2019),Denies prior hernia repair,genuine_contradiction,1,proc_genuine
+P0034_X002,P0034,Hemoglobin 14.7 g/dL blood 2026-07-09 07:11,Hemoglobin 26.5 g/dL blood 2026-07-09 07:11,genuine_contradiction,1,lab_genuine
+P0034_X003,P0034,Diagnosis: urinary tract infection (as of 2026-07-09),No evidence of urinary tract infection (as of 2026-07-09),genuine_contradiction,1,dx_genuine
+P0034_X004,P0034,Sulfonamides allergy (hives),No known drug allergies,genuine_contradiction,1,allergy_nkda
+P0034_X005,P0034,Status post total knee replacement (2014),History of total knee replacement noted,no_conflict,0,proc_consistent
+P0034_X006,P0034,Metoprolol 50 mg PO BID (as of 2026-07-09),No known drug allergies,no_conflict,0,irrelevant
+P0035_X000,P0035,Amlodipine 10 mg PO daily (as of 2026-04-20),Amlodipine decreased to 2.5 mg PO daily (as of 2026-04-22),legitimate_update,0,med_update
+P0035_X001,P0035,Morphine allergy (itching),Patient denies any allergy to morphine,genuine_contradiction,1,allergy_genuine
+P0035_X002,P0035,Status post total knee replacement (2007),Denies prior total knee replacement,genuine_contradiction,1,proc_genuine
+P0035_X003,P0035,Diagnosis: hypertension (as of 2026-04-20),Hypertension resolved (as of 2026-04-25),legitimate_update,0,dx_update
+P0035_X004,P0035,Glucose 158.4 mg/dL serum 2026-04-20 07:20,Glucose 253.4 mg/dL serum 2026-04-20 07:20,genuine_contradiction,1,lab_genuine
+P0035_X005,P0035,Denies prior total knee replacement,Morphine allergy (itching),no_conflict,0,irrelevant
+P0036_X000,P0036,Sulfonamides allergy (hives),Sulfonamides allergy (hives) - avoid,no_conflict,0,allergy_consistent
+P0036_X001,P0036,Lisinopril 20 mg PO daily (as of 2026-03-10),Lisinopril 5 mg PO daily,ambiguous,0,med_copied_forward
+P0036_X002,P0036,Furosemide 80 mg IV daily (as of 2026-03-08),Furosemide decreased to 40 mg IV daily (as of 2026-03-10),legitimate_update,0,med_update
+P0036_X003,P0036,Penicillin allergy (rash),No known allergy to penicillin,genuine_contradiction,1,allergy_genuine
+P0036_X004,P0036,Diagnosis: urinary tract infection (as of 2026-03-08),Urinary tract infection resolved (as of 2026-03-13),legitimate_update,0,dx_update
+P0036_X005,P0036,Morphine allergy (itching),No known drug allergies,genuine_contradiction,1,allergy_nkda
+P0036_X006,P0036,Sulfonamides allergy (hives) - avoid,Urinary tract infection resolved (as of 2026-03-13),no_conflict,0,irrelevant
+P0037_X000,P0037,Amlodipine 5 mg PO daily (as of 2026-06-14),Amlodipine increased to 10 mg PO daily (as of 2026-06-16),legitimate_update,0,med_update
+P0037_X001,P0037,Creatinine 3.0 mg/dL serum 2026-06-14 06:18,Creatinine 1.8 mg/dL serum 2026-06-14 06:18,genuine_contradiction,1,lab_genuine
+P0037_X002,P0037,Diagnosis: acute kidney injury (as of 2026-06-14),Acute kidney injury resolved (as of 2026-06-19),legitimate_update,0,dx_update
+P0037_X003,P0037,Potassium 3.6 mmol/L serum 2026-06-14 06:39,Potassium 5.4 mmol/L 2026-06-14 06:39,ambiguous,0,lab_missing_specimen
+P0037_X004,P0037,Diagnosis: urinary tract infection (as of 2026-06-14),No evidence of urinary tract infection (as of 2026-06-14),genuine_contradiction,1,dx_genuine
+P0038_X000,P0038,Warfarin 5 mg PO daily (as of 2026-05-14),Warfarin increased to 7.5 mg PO daily (as of 2026-05-16),legitimate_update,0,med_update
+P0038_X001,P0038,Diagnosis: urinary tract infection (as of 2026-05-14),Urinary tract infection resolved (as of 2026-05-19),legitimate_update,0,dx_update
+P0038_X002,P0038,Diagnosis: type 2 diabetes (as of 2026-05-14),Continues to have type 2 diabetes,no_conflict,0,dx_consistent
+P0038_X003,P0038,Creatinine 1.4 mg/dL serum 2026-05-14 07:47,Creatinine 0.8 mg/dL 2026-05-14 07:47,ambiguous,0,lab_missing_specimen
+P0038_X004,P0038,Codeine allergy (nausea),No known drug allergies,genuine_contradiction,1,allergy_nkda
+P0038_X005,P0038,Warfarin increased to 7.5 mg PO daily (as of 2026-05-16),Codeine allergy (nausea),no_conflict,0,irrelevant
+P0039_X000,P0039,Diagnosis: hypertension (as of 2026-01-09),Continues to have hypertension,no_conflict,0,dx_consistent
+P0039_X001,P0039,Potassium 5.5 mmol/L serum 2026-01-09 06:44,Potassium 3.3 mmol/L 2026-01-09 06:44,ambiguous,0,lab_missing_specimen
+P0039_X002,P0039,Diagnosis: pneumonia (as of 2026-01-09),Pneumonia resolved (as of 2026-01-14),legitimate_update,0,dx_update
+P0039_X003,P0039,Warfarin 2.5 mg PO daily (as of 2026-01-09),Warfarin 5 mg PO daily,ambiguous,0,med_missing_date
+P0039_X004,P0039,Status post cholecystectomy (2016),History of cholecystectomy noted,no_conflict,0,proc_consistent
+P0039_X005,P0039,Metformin 1000 mg PO BID (as of 2026-01-11),Metformin 500 mg PO BID,ambiguous,0,med_copied_forward
+P0039_X006,P0039,Potassium 5.5 mmol/L serum 2026-01-09 06:44,Pneumonia resolved (as of 2026-01-14),no_conflict,0,irrelevant
+P0040_X000,P0040,Atorvastatin 40 mg PO nightly (as of 2026-07-16),Dose of atorvastatin increased: now 80 mg PO nightly (as of 2026-07-18),legitimate_update,0,med_update
+P0040_X001,P0040,Sodium 130.3 mmol/L serum 2026-07-16 06:54,Sodium 136.1 mmol/L serum 2026-07-18 06:07,no_conflict,0,lab_time_change
+P0040_X002,P0040,Carvedilol 6.25 mg PO BID (as of 2026-07-18),Carvedilol 3.125 mg PO BID,ambiguous,0,med_copied_forward
+P0040_X003,P0040,Diagnosis: pneumonia (as of 2026-07-16),No evidence of pneumonia (as of 2026-07-16),genuine_contradiction,1,dx_genuine
+P0040_X004,P0040,Potassium 4.3 mmol/L serum 2026-07-16 07:22,Potassium 7.7 mmol/L serum 2026-07-16 07:22,genuine_contradiction,1,lab_genuine
+P0040_X005,P0040,Diagnosis: hypertension (as of 2026-07-16),Continues to have hypertension,no_conflict,0,dx_consistent
+P0040_X006,P0040,Diagnosis: pneumonia (as of 2026-07-16),Continues to have hypertension,no_conflict,0,irrelevant
+P0040_X007,P0040,Potassium 7.7 mmol/L serum 2026-07-16 07:22,Carvedilol 3.125 mg PO BID,no_conflict,0,irrelevant
+P0041_X000,P0041,Cephalexin allergy (rash),Patient denies any allergy to cephalexin,genuine_contradiction,1,allergy_genuine
+P0041_X001,P0041,Atorvastatin 20 mg PO nightly (as of 2026-03-23),Atorvastatin 80 mg PO nightly,ambiguous,0,med_copied_forward
+P0041_X002,P0041,Metoprolol 100 mg PO BID (as of 2026-03-21),Metoprolol decreased to 50 mg PO BID (as of 2026-03-23),legitimate_update,0,med_update
+P0041_X003,P0041,Diagnosis: type 2 diabetes (as of 2026-03-21),Type 2 diabetes resolved (as of 2026-03-26),legitimate_update,0,dx_update
+P0041_X004,P0041,Amlodipine 5 mg PO daily (as of 2026-03-21),Amlodipine 10 mg PO daily,ambiguous,0,med_missing_date
+P0041_X005,P0041,Metformin 500 mg PO BID (as of 2026-03-21),Metformin 850 mg PO BID (as of 2026-03-21),genuine_contradiction,1,med_genuine
+P0041_X006,P0041,Cephalexin allergy (rash),Atorvastatin 80 mg PO nightly,no_conflict,0,irrelevant
+P0042_X000,P0042,History of atrial fibrillation,No atrial fibrillation,ambiguous,0,dx_ambiguous
+P0042_X001,P0042,Diagnosis: acute kidney injury (as of 2026-02-01),Acute kidney injury resolved (as of 2026-02-06),legitimate_update,0,dx_update
+P0042_X002,P0042,Metformin 1000 mg PO BID (as of 2026-02-01),Continue Metformin 1000 mg PO BID (as of 2026-02-03),no_conflict,0,med_consistent
+P0042_X003,P0042,Creatinine 0.7 mg/dL serum 2026-02-01 07:30,Creatinine 62 umol/L serum 2026-02-01 07:30,no_conflict,0,lab_unit
+P0042_X004,P0042,Hemoglobin 8.7 g/dL blood 2026-02-01 06:02,Hemoglobin 9.0 g/dL blood 2026-02-03 06:28,no_conflict,0,lab_time_change
+P0042_X005,P0042,Carvedilol 3.125 mg PO BID (as of 2026-02-01),Carvedilol increased to 12.5 mg PO BID (as of 2026-02-03),legitimate_update,0,med_update
+P0042_X006,P0042,No atrial fibrillation,Diagnosis: acute kidney injury (as of 2026-02-01),no_conflict,0,irrelevant
+P0043_X000,P0043,Carvedilol 6.25 mg PO BID (as of 2026-03-10),Carvedilol 3.125 mg PO BID,ambiguous,0,med_missing_date
+P0043_X001,P0043,Diagnosis: heart failure (as of 2026-03-10),Continues to have heart failure,no_conflict,0,dx_consistent
+P0043_X002,P0043,Status post cholecystectomy (2022),Denies prior cholecystectomy,genuine_contradiction,1,proc_genuine
+P0043_X003,P0043,Diagnosis: pneumonia (as of 2026-03-10),Pneumonia resolved (as of 2026-03-15),legitimate_update,0,dx_update
+P0043_X004,P0043,Diagnosis: acute kidney injury (as of 2026-03-10),No evidence of acute kidney injury (as of 2026-03-10),genuine_contradiction,1,dx_genuine
+P0043_X005,P0043,Status post hernia repair (2019),History of hernia repair noted,no_conflict,0,proc_consistent
+P0043_X006,P0043,Status post hernia repair (2019),Continues to have heart failure,no_conflict,0,irrelevant
+P0044_X000,P0044,Warfarin 7.5 mg PO daily (as of 2026-02-16),Warfarin decreased to 2.5 mg PO daily (as of 2026-02-18),legitimate_update,0,med_update
+P0044_X001,P0044,Diagnosis: type 2 diabetes (as of 2026-02-16),No evidence of type 2 diabetes (as of 2026-02-16),genuine_contradiction,1,dx_genuine
+P0044_X002,P0044,Penicillin allergy (rash),Penicillin allergy (rash) - avoid,no_conflict,0,allergy_consistent
+P0044_X003,P0044,Codeine allergy (nausea),No known allergy to codeine,genuine_contradiction,1,allergy_genuine
+P0044_X004,P0044,Amlodipine 5 mg PO daily (as of 2026-02-16),Amlodipine 2.5 mg PO daily (as of 2026-02-16),genuine_contradiction,1,med_genuine
+P0044_X005,P0044,Status post coronary artery bypass grafting (2010),Denies prior coronary artery bypass grafting,genuine_contradiction,1,proc_genuine
+P0044_X006,P0044,Warfarin 7.5 mg PO daily (as of 2026-02-16),Denies prior coronary artery bypass grafting,no_conflict,0,irrelevant
+P0045_X000,P0045,Status post coronary artery bypass grafting (2015),Denies prior coronary artery bypass grafting,genuine_contradiction,1,proc_genuine
+P0045_X001,P0045,Hemoglobin 9.7 g/dL blood 2026-01-23 06:37,Hemoglobin 14.5 g/dL 2026-01-23 06:37,ambiguous,0,lab_missing_specimen
+P0045_X002,P0045,Diagnosis: urinary tract infection (as of 2026-01-23),Continues to have urinary tract infection,no_conflict,0,dx_consistent
+P0045_X003,P0045,Diagnosis: pneumonia (as of 2026-01-23),Pneumonia resolved (as of 2026-01-28),legitimate_update,0,dx_update
+P0045_X004,P0045,Status post hernia repair (2017),History of hernia repair noted,no_conflict,0,proc_consistent
+P0045_X005,P0045,Metoprolol 100 mg PO BID (as of 2026-01-23),Dose of metoprolol decreased: now 25 mg PO BID (as of 2026-01-25),legitimate_update,0,med_update
+P0045_X006,P0045,Status post coronary artery bypass grafting (2015),Dose of metoprolol decreased: now 25 mg PO BID (as of 2026-01-25),no_conflict,0,irrelevant
+P0046_X000,P0046,Lisinopril 5 mg PO daily (as of 2026-01-23),Continue Lisinopril 5 mg PO daily (as of 2026-01-25),no_conflict,0,med_consistent
+P0046_X001,P0046,Status post cholecystectomy (2018),History of cholecystectomy noted,no_conflict,0,proc_consistent
+P0046_X002,P0046,History of acute kidney injury,No acute kidney injury,ambiguous,0,dx_ambiguous
+P0046_X003,P0046,Amlodipine 5 mg PO daily (as of 2026-01-23),Amlodipine 2.5 mg PO daily,ambiguous,0,med_missing_date
+P0046_X004,P0046,Warfarin 7.5 mg PO daily (as of 2026-01-25),Warfarin 5 mg PO daily,ambiguous,0,med_copied_forward
+P0046_X005,P0046,Hemoglobin 7.0 g/dL blood 2026-01-23 06:01,Hemoglobin 10.5 g/dL 2026-01-23 06:01,ambiguous,0,lab_missing_specimen
+P0046_X006,P0046,Hemoglobin 7.0 g/dL blood 2026-01-23 06:01,No acute kidney injury,no_conflict,0,irrelevant
+P0047_X000,P0047,Amlodipine 10 mg PO daily (as of 2026-06-14),Amlodipine 2.5 mg PO daily,ambiguous,0,med_missing_date
+P0047_X001,P0047,Cephalexin allergy (rash),Cephalexin allergy (rash) - avoid,no_conflict,0,allergy_consistent
+P0047_X002,P0047,Creatinine 0.7 mg/dL serum 2026-06-14 06:50,Creatinine 62 umol/L serum 2026-06-14 06:50,no_conflict,0,lab_unit
+P0047_X003,P0047,Diagnosis: acute kidney injury (as of 2026-06-14),Acute kidney injury resolved (as of 2026-06-19),legitimate_update,0,dx_update
+P0047_X004,P0047,Sodium 137.3 mmol/L serum 2026-06-14 06:46,Sodium 206.0 mmol/L 2026-06-14 06:46,ambiguous,0,lab_missing_specimen
+P0047_X005,P0047,Carvedilol 6.25 mg PO BID (as of 2026-06-14),Dose of carvedilol increased: now 12.5 mg PO BID (as of 2026-06-16),legitimate_update,0,med_update
+P0047_X006,P0047,Dose of carvedilol increased: now 12.5 mg PO BID (as of 2026-06-16),Creatinine 0.7 mg/dL serum 2026-06-14 06:50,no_conflict,0,irrelevant
+P0048_X000,P0048,Carvedilol 3.125 mg PO BID (as of 2026-01-27),Dose of carvedilol increased: now 12.5 mg PO BID (as of 2026-01-29),legitimate_update,0,med_update
+P0048_X001,P0048,Diagnosis: acute kidney injury (as of 2026-01-27),Acute kidney injury resolved (as of 2026-02-01),legitimate_update,0,dx_update
+P0048_X002,P0048,Furosemide 80 mg IV daily (as of 2026-01-27),Continue Furosemide 80 mg IV daily (as of 2026-01-29),no_conflict,0,med_consistent
+P0048_X003,P0048,Morphine allergy (itching),No known drug allergies,genuine_contradiction,1,allergy_nkda
+P0048_X004,P0048,Metformin 850 mg PO BID (as of 2026-01-29),Metformin 1000 mg PO BID,ambiguous,0,med_copied_forward
+P0048_X005,P0048,Carvedilol 3.125 mg PO BID (as of 2026-01-27),Continue Furosemide 80 mg IV daily (as of 2026-01-29),no_conflict,0,irrelevant
+P0048_X006,P0048,Continue Furosemide 80 mg IV daily (as of 2026-01-29),Morphine allergy (itching),no_conflict,0,irrelevant
+P0049_X000,P0049,Metformin 850 mg PO BID (as of 2026-02-28),Metformin increased to 1000 mg PO BID (as of 2026-03-02),legitimate_update,0,med_update
+P0049_X001,P0049,Diagnosis: type 2 diabetes (as of 2026-02-28),Type 2 diabetes resolved (as of 2026-03-05),legitimate_update,0,dx_update
+P0049_X002,P0049,History of acute kidney injury,No acute kidney injury,ambiguous,0,dx_ambiguous
+P0049_X003,P0049,Status post coronary artery bypass grafting (2013),History of coronary artery bypass grafting noted,no_conflict,0,proc_consistent
+P0049_X004,P0049,Codeine allergy (nausea),No known drug allergies,genuine_contradiction,1,allergy_nkda
+P0049_X005,P0049,Diagnosis: type 2 diabetes (as of 2026-02-28),History of coronary artery bypass grafting noted,no_conflict,0,irrelevant
+P0050_X000,P0050,Amlodipine 5 mg PO daily (as of 2026-06-04),Dose of amlodipine decreased: now 2.5 mg PO daily (as of 2026-06-06),legitimate_update,0,med_update
+P0050_X001,P0050,Lisinopril 5 mg PO daily (as of 2026-06-06),Lisinopril 20 mg PO daily,ambiguous,0,med_copied_forward
+P0050_X002,P0050,Diagnosis: atrial fibrillation (as of 2026-06-04),No evidence of atrial fibrillation (as of 2026-06-04),genuine_contradiction,1,dx_genuine
+P0050_X003,P0050,History of acute kidney injury,No acute kidney injury,ambiguous,0,dx_ambiguous
+P0050_X004,P0050,Diagnosis: urinary tract infection (as of 2026-06-04),Urinary tract infection resolved (as of 2026-06-09),legitimate_update,0,dx_update
+P0050_X005,P0050,Lisinopril 20 mg PO daily,Diagnosis: urinary tract infection (as of 2026-06-04),no_conflict,0,irrelevant
+P0051_X000,P0051,Furosemide 40 mg IV daily (as of 2026-03-11),Dose of furosemide decreased: now 20 mg IV daily (as of 2026-03-13),legitimate_update,0,med_update
+P0051_X001,P0051,Diagnosis: pneumonia (as of 2026-03-11),Pneumonia resolved (as of 2026-03-16),legitimate_update,0,dx_update
+P0051_X002,P0051,Sulfonamides allergy (hives),Sulfonamides allergy (hives) - avoid,no_conflict,0,allergy_consistent
+P0051_X003,P0051,Diagnosis: type 2 diabetes (as of 2026-03-11),No evidence of type 2 diabetes (as of 2026-03-11),genuine_contradiction,1,dx_genuine
+P0051_X004,P0051,Lisinopril 5 mg PO daily (as of 2026-03-13),Lisinopril 20 mg PO daily,ambiguous,0,med_copied_forward
+P0051_X005,P0051,Status post cholecystectomy (2011),History of cholecystectomy noted,no_conflict,0,proc_consistent
+P0051_X006,P0051,Sulfonamides allergy (hives),Lisinopril 20 mg PO daily,no_conflict,0,irrelevant
+P0051_X007,P0051,Dose of furosemide decreased: now 20 mg IV daily (as of 2026-03-13),Status post cholecystectomy (2011),no_conflict,0,irrelevant
+P0051_X008,P0051,Status post cholecystectomy (2011),Lisinopril 5 mg PO daily (as of 2026-03-13),no_conflict,0,irrelevant
+P0052_X000,P0052,History of hypertension,No hypertension,ambiguous,0,dx_ambiguous
+P0052_X001,P0052,Sulfonamides allergy (hives),No known drug allergies,genuine_contradiction,1,allergy_nkda
+P0052_X002,P0052,Potassium 5.8 mmol/L serum 2026-05-02 07:56,Potassium 3.5 mmol/L serum 2026-05-02 07:56,genuine_contradiction,1,lab_genuine
+P0052_X003,P0052,Diagnosis: heart failure (as of 2026-05-02),Heart failure resolved (as of 2026-05-07),legitimate_update,0,dx_update
+P0052_X004,P0052,Diagnosis: pneumonia (as of 2026-05-02),No evidence of pneumonia (as of 2026-05-02),genuine_contradiction,1,dx_genuine
+P0052_X005,P0052,Warfarin 2.5 mg PO daily (as of 2026-05-04),Warfarin 5 mg PO daily,ambiguous,0,med_copied_forward
+P0052_X006,P0052,Sulfonamides allergy (hives),No hypertension,no_conflict,0,irrelevant
+P0052_X007,P0052,Warfarin 5 mg PO daily,Sulfonamides allergy (hives),no_conflict,0,irrelevant
+P0053_X000,P0053,Hemoglobin 12.7 g/dL blood 2026-03-12 06:14,Hemoglobin 12.3 g/dL blood 2026-03-14 07:18,no_conflict,0,lab_time_change
+P0053_X001,P0053,Diagnosis: acute kidney injury (as of 2026-03-12),Acute kidney injury resolved (as of 2026-03-17),legitimate_update,0,dx_update
+P0053_X002,P0053,Lisinopril 20 mg PO daily (as of 2026-03-12),Continue Lisinopril 20 mg PO daily (as of 2026-03-14),no_conflict,0,med_consistent
+P0053_X003,P0053,Creatinine 2.8 mg/dL serum 2026-03-12 07:20,Creatinine 248 umol/L serum 2026-03-12 07:20,no_conflict,0,lab_unit
+P0053_X004,P0053,Glucose 234.4 mg/dL serum 2026-03-12 07:14,Glucose 117.2 mg/dL serum 2026-03-12 07:14,genuine_contradiction,1,lab_genuine
+P0053_X005,P0053,Diagnosis: hypertension (as of 2026-03-12),Continues to have hypertension,no_conflict,0,dx_consistent
+P0053_X006,P0053,Acute kidney injury resolved (as of 2026-03-17),Continue Lisinopril 20 mg PO daily (as of 2026-03-14),no_conflict,0,irrelevant
+P0053_X007,P0053,Creatinine 2.8 mg/dL serum 2026-03-12 07:20,Glucose 117.2 mg/dL serum 2026-03-12 07:14,no_conflict,0,irrelevant
+P0054_X000,P0054,Warfarin 7.5 mg PO daily (as of 2026-07-16),Warfarin 5 mg PO daily,ambiguous,0,med_copied_forward
+P0054_X001,P0054,History of type 2 diabetes,No type 2 diabetes,ambiguous,0,dx_ambiguous
+P0054_X002,P0054,Atorvastatin 40 mg PO nightly (as of 2026-07-14),Dose of atorvastatin decreased: now 10 mg PO nightly (as of 2026-07-16),legitimate_update,0,med_update
+P0054_X003,P0054,Diagnosis: pneumonia (as of 2026-07-14),No evidence of pneumonia (as of 2026-07-14),genuine_contradiction,1,dx_genuine
+P0054_X004,P0054,Creatinine 2.2 mg/dL serum 2026-07-14 07:34,Creatinine 194 umol/L serum 2026-07-14 07:34,no_conflict,0,lab_unit
+P0054_X005,P0054,Diagnosis: atrial fibrillation (as of 2026-07-14),Continues to have atrial fibrillation,no_conflict,0,dx_consistent
+P0055_X000,P0055,Furosemide 20 mg IV daily (as of 2026-06-27),Furosemide 80 mg IV daily,ambiguous,0,med_copied_forward
+P0055_X001,P0055,Sodium 138.0 mmol/L serum 2026-06-25 06:32,Sodium 207.0 mmol/L 2026-06-25 06:32,ambiguous,0,lab_missing_specimen
+P0055_X002,P0055,Diagnosis: acute kidney injury (as of 2026-06-25),Continues to have acute kidney injury,no_conflict,0,dx_consistent
+P0055_X003,P0055,Potassium 4.5 mmol/L serum 2026-06-25 07:31,Potassium 2.2 mmol/L serum 2026-06-25 07:31,genuine_contradiction,1,lab_genuine
+P0055_X004,P0055,History of pneumonia,No pneumonia,ambiguous,0,dx_ambiguous
+P0055_X005,P0055,Creatinine 1.7 mg/dL serum 2026-06-25 06:28,Creatinine 150 umol/L serum 2026-06-25 06:28,no_conflict,0,lab_unit
+P0055_X006,P0055,Sodium 138.0 mmol/L serum 2026-06-25 06:32,Furosemide 80 mg IV daily,no_conflict,0,irrelevant
+P0055_X007,P0055,Furosemide 20 mg IV daily (as of 2026-06-27),History of pneumonia,no_conflict,0,irrelevant
+P0055_X008,P0055,Diagnosis: acute kidney injury (as of 2026-06-25),No pneumonia,no_conflict,0,irrelevant
+P0056_X000,P0056,Status post coronary artery bypass grafting (2006),History of coronary artery bypass grafting noted,no_conflict,0,proc_consistent
+P0056_X001,P0056,History of urinary tract infection,No urinary tract infection,ambiguous,0,dx_ambiguous
+P0056_X002,P0056,Amlodipine 10 mg PO daily (as of 2026-05-16),Amlodipine 2.5 mg PO daily,ambiguous,0,med_missing_date
+P0056_X003,P0056,Diagnosis: acute kidney injury (as of 2026-05-16),Acute kidney injury resolved (as of 2026-05-21),legitimate_update,0,dx_update
+P0056_X004,P0056,Metformin 850 mg PO BID (as of 2026-05-18),Metformin 1000 mg PO BID,ambiguous,0,med_copied_forward
+P0056_X005,P0056,Creatinine 1.5 mg/dL serum 2026-05-16 07:01,Creatinine 133 umol/L serum 2026-05-16 07:01,no_conflict,0,lab_unit
+P0056_X006,P0056,Acute kidney injury resolved (as of 2026-05-21),Amlodipine 2.5 mg PO daily,no_conflict,0,irrelevant
+P0056_X007,P0056,Metformin 850 mg PO BID (as of 2026-05-18),Diagnosis: acute kidney injury (as of 2026-05-16),no_conflict,0,irrelevant
+P0057_X000,P0057,Furosemide 20 mg IV daily (as of 2026-05-30),Furosemide increased to 40 mg IV daily (as of 2026-06-01),legitimate_update,0,med_update
+P0057_X001,P0057,Diagnosis: heart failure (as of 2026-05-30),Heart failure resolved (as of 2026-06-04),legitimate_update,0,dx_update
+P0057_X002,P0057,Codeine allergy (nausea),Codeine allergy (nausea) - avoid,no_conflict,0,allergy_consistent
+P0057_X003,P0057,Sodium 134.0 mmol/L serum 2026-05-30 06:37,Sodium 136.0 mmol/L serum 2026-06-01 06:42,no_conflict,0,lab_time_change
+P0057_X004,P0057,Sulfonamides allergy (hives),Patient denies any allergy to sulfonamides,genuine_contradiction,1,allergy_genuine
+P0057_X005,P0057,History of urinary tract infection,No urinary tract infection,ambiguous,0,dx_ambiguous
+P0057_X006,P0057,Furosemide increased to 40 mg IV daily (as of 2026-06-01),Codeine allergy (nausea),no_conflict,0,irrelevant
+P0057_X007,P0057,No urinary tract infection,Sodium 134.0 mmol/L serum 2026-05-30 06:37,no_conflict,0,irrelevant
+P0057_X008,P0057,Furosemide increased to 40 mg IV daily (as of 2026-06-01),Heart failure resolved (as of 2026-06-04),no_conflict,0,irrelevant
+P0058_X000,P0058,Metformin 500 mg PO BID (as of 2026-03-30),Metformin increased to 1000 mg PO BID (as of 2026-04-01),legitimate_update,0,med_update
+P0058_X001,P0058,Morphine allergy (itching),Morphine allergy (itching) - avoid,no_conflict,0,allergy_consistent
+P0058_X002,P0058,Diagnosis: pneumonia (as of 2026-03-30),Pneumonia resolved (as of 2026-04-04),legitimate_update,0,dx_update
+P0058_X003,P0058,Creatinine 2.4 mg/dL serum 2026-03-30 07:24,Creatinine 212 umol/L serum 2026-03-30 07:24,no_conflict,0,lab_unit
+P0058_X004,P0058,Furosemide 40 mg IV daily (as of 2026-04-01),Furosemide 20 mg IV daily,ambiguous,0,med_copied_forward
+P0058_X005,P0058,History of hypertension,No hypertension,ambiguous,0,dx_ambiguous
+P0058_X006,P0058,Pneumonia resolved (as of 2026-04-04),No hypertension,no_conflict,0,irrelevant
+P0059_X000,P0059,Glucose 71.7 mg/dL serum 2026-06-02 06:18,Glucose 174.9 mg/dL serum 2026-06-04 07:51,no_conflict,0,lab_time_change
+P0059_X001,P0059,Cephalexin allergy (rash),Cephalexin allergy (rash) - avoid,no_conflict,0,allergy_consistent
+P0059_X002,P0059,Warfarin 2.5 mg PO daily (as of 2026-06-02),Dose of warfarin increased: now 7.5 mg PO daily (as of 2026-06-04),legitimate_update,0,med_update
+P0059_X003,P0059,Lisinopril 5 mg PO daily (as of 2026-06-02),Continue Lisinopril 5 mg PO daily (as of 2026-06-04),no_conflict,0,med_consistent
+P0059_X004,P0059,Sodium 146.1 mmol/L serum 2026-06-02 07:09,Sodium 219.1 mmol/L 2026-06-02 07:09,ambiguous,0,lab_missing_specimen
+P0059_X005,P0059,Diagnosis: heart failure (as of 2026-06-02),Heart failure resolved (as of 2026-06-07),legitimate_update,0,dx_update
+P0060_X000,P0060,Diagnosis: urinary tract infection (as of 2026-02-26),Urinary tract infection resolved (as of 2026-03-03),legitimate_update,0,dx_update
+P0060_X001,P0060,Penicillin allergy (rash),No known drug allergies,genuine_contradiction,1,allergy_nkda
+P0060_X002,P0060,Status post appendectomy (2012),History of appendectomy noted,no_conflict,0,proc_consistent
+P0060_X003,P0060,Atorvastatin 80 mg PO nightly (as of 2026-02-26),Dose of atorvastatin decreased: now 10 mg PO nightly (as of 2026-02-28),legitimate_update,0,med_update
+P0060_X004,P0060,History of atrial fibrillation,No atrial fibrillation,ambiguous,0,dx_ambiguous
+P0060_X005,P0060,History of atrial fibrillation,Urinary tract infection resolved (as of 2026-03-03),no_conflict,0,irrelevant
+P0060_X006,P0060,Atorvastatin 80 mg PO nightly (as of 2026-02-26),History of appendectomy noted,no_conflict,0,irrelevant
+P0060_X007,P0060,History of atrial fibrillation,History of appendectomy noted,no_conflict,0,irrelevant

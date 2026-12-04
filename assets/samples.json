@@ -1,0 +1,272 @@
+[
+ {
+  "text": "The current data demonstrated that ApoM T-778 C and C-1065A SNPs were associated with increased risk of ischemic stroke in this Han Chinese population.",
+  "levels": {
+   "0": {
+    "raw_img": "assets/c0_L0_raw.png",
+    "pre_img": "assets/c0_L0_pre.png",
+    "ocr_raw": "The current data demonstrated that ApoM T-778 C and C-1065A SNPs were associated with increased risk of ischemic stroke in this Han Chinese population.",
+    "ocr_pre": "The current data demonstrated that ApoM T-778 C and C-1065A SNPs were associated with increased risk of ischemic stroke in this Han Chinese population.",
+    "cer_raw": 0.0,
+    "cer_pre": 0.0,
+    "conf_raw": 94.95833333333333,
+    "conf_pre": 95.04166666666667
+   },
+   "1": {
+    "raw_img": "assets/c0_L1_raw.png",
+    "pre_img": "assets/c0_L1_pre.png",
+    "ocr_raw": "The current data demonstrated that ApoM T-778 C and C-1065A SNPs were associated with increased risk of ischemic stroke in this Han Chinese population.",
+    "ocr_pre": "The current data demonstrated that ApoM T-778 C and C-1065A SNPs were associated with increased risk of ischemic stroke in this Han Chinese population.",
+    "cer_raw": 0.0,
+    "cer_pre": 0.0,
+    "conf_raw": 95.08333333333333,
+    "conf_pre": 94.58333333333333
+   },
+   "2": {
+    "raw_img": "assets/c0_L2_raw.png",
+    "pre_img": "assets/c0_L2_pre.png",
+    "ocr_raw": ". The current data demonstrated that ApoM.1:778.C and C-1065A SNPs were associated with. id increased risk of ischemic stroke in this Han Chinese population. Se bess",
+    "ocr_pre": "The current data demonstrated that ApoM.T-778 C and C-1065A SNPs were associated with . increased risk of ischemic stroke in this Han Chinese population. - ; ,",
+    "cer_raw": 0.11920529801324503,
+    "cer_pre": 0.059602649006622516,
+    "conf_raw": 66.92307692307692,
+    "conf_pre": 84.55555555555556
+   },
+   "3": {
+    "raw_img": "assets/c0_L3_raw.png",
+    "pre_img": "assets/c0_L3_pre.png",
+    "ocr_raw": "% BPR ERA a me MRIs oe Or eT Sie ee ts wee oP ea): Ses : el current data d\u00e9monstrated that ApoM:E-778'C and C-1065A pepe ee ie >\u201d thoreated risk of icoher DES ee aE SEIS SP CAE SONS Fe ae ey ae Pee BNR: ee",
+    "ocr_pre": "The current date demoriitrated that ApeM.T:778 C aid C-S00GA Shite Wins",
+    "cer_raw": 0.8609271523178808,
+    "cer_pre": 0.6158940397350994,
+    "conf_raw": 25.680851063829788,
+    "conf_pre": 46.09090909090909
+   }
+  }
+ },
+ {
+  "text": "Allele C of SNP T-778C may increase promoter activity and confer the risk susceptibility to the development of T1D.",
+  "levels": {
+   "0": {
+    "raw_img": "assets/c1_L0_raw.png",
+    "pre_img": "assets/c1_L0_pre.png",
+    "ocr_raw": "Allele C of SNP T-778C may increase promoter activity and confer the risk susceptibility to the development of T1D.",
+    "ocr_pre": "Allele C of SNP T-778C may increase promoter activity and confer the risk susceptibility to the development of T1D.",
+    "cer_raw": 0.0,
+    "cer_pre": 0.0,
+    "conf_raw": 94.6842105263158,
+    "conf_pre": 94.63157894736842
+   },
+   "1": {
+    "raw_img": "assets/c1_L1_raw.png",
+    "pre_img": "assets/c1_L1_pre.png",
+    "ocr_raw": "Allele C of SNP T-778C may increase promoter activity and confer the risk susceptibility to the development of T1D.",
+    "ocr_pre": "Allele C of SNP T-778C may increase promoter activity and confer the risk susceptibility to the development of T1D.",
+    "cer_raw": 0.0,
+    "cer_pre": 0.0,
+    "conf_raw": 94.73684210526316,
+    "conf_pre": 94.6842105263158
+   },
+   "2": {
+    "raw_img": "assets/c1_L2_raw.png",
+    "pre_img": "assets/c1_L2_pre.png",
+    "ocr_raw": "Allele C of SNP T-778C may increase promoter activity and conferthe risk. = < susceptibility to. the development of T1D. i he ee A ee Bey",
+    "ocr_pre": "Allele C of SNP T-778C may increase promoter activity and confer the risk susceptibility to the development of T1D. , ue 7",
+    "cer_raw": 0.20869565217391303,
+    "cer_pre": 0.06086956521739131,
+    "conf_raw": 68.15384615384616,
+    "conf_pre": 84.45454545454545
+   },
+   "3": {
+    "raw_img": "assets/c1_L3_raw.png",
+    "pre_img": "assets/c1_L3_pre.png",
+    "ocr_raw": "alo i SEES Slap nner yt cae a Sc yg ge a a tas : AG Pep ee Gene ee SHG the risk ear on Uehara a a by : : . bit \u00e9s Par aaah eect bso ce en SSCL CeO ra manemitcaniari en fi hes pues ent of epee (Re ea SaaS Bron le: ee Pee",
+    "ocr_pre": "Allele C of SNP T-778C may increase promoter activity. and enmiag\u2019 i es | susceptibility to the development TID. tat rr ~",
+    "cer_raw": 1.4956521739130435,
+    "cer_pre": 0.22608695652173913,
+    "conf_raw": 16.70689655172414,
+    "conf_pre": 45.54545454545455
+   }
+  }
+ },
+ {
+  "text": "The present findings suggest that the C allele at nucleotide -778 in the apoM gene is a risk factor for genetic susceptibility to CAD and is also associated with TC levels in Han Chinese.",
+  "levels": {
+   "0": {
+    "raw_img": "assets/c2_L0_raw.png",
+    "pre_img": "assets/c2_L0_pre.png",
+    "ocr_raw": "The present findings suggest that the C allele at nucleotide -778 in the apoM gene is a risk factor for genetic susceptibility to CAD and is also associated with TC levels in Han Chinese.",
+    "ocr_pre": "The present findings suggest that the C allele at nucleotide -778 in the apoM gene is a risk factor for genetic susceptibility to CAD and is also associated with TC levels in Han Chinese.",
+    "cer_raw": 0.0,
+    "cer_pre": 0.0,
+    "conf_raw": 95.0,
+    "conf_pre": 94.82352941176471
+   },
+   "1": {
+    "raw_img": "assets/c2_L1_raw.png",
+    "pre_img": "assets/c2_L1_pre.png",
+    "ocr_raw": "The present findings suggest that the C allele at nucleotide -778 in the apoM gene is a risk factor for genetic susceptibility to CAD and is also associated with TC levels in Han Chinese.",
+    "ocr_pre": "The present findings suggest that the C allele at nucleotide -778 in the apoM gene is a risk factor for genetic susceptibility to CAD and is also associated with TC levels in Han Chinese.",
+    "cer_raw": 0.0,
+    "cer_pre": 0.0,
+    "conf_raw": 95.41176470588235,
+    "conf_pre": 95.29411764705883
+   },
+   "2": {
+    "raw_img": "assets/c2_L2_raw.png",
+    "pre_img": "assets/c2_L2_pre.png",
+    "ocr_raw": "The present findings suggest that the C allele at nucleotide 778 in the apoM gene is oe es er! risk factor for genetic susceptibility to CAD and is also associated with TC levels in jee : Han Chinese. ~~, \u00ab Foe ote Beene Hee Soe eae wae",
+    "ocr_pre": ". The present findings suggest that the C allele at nucleotide -778 in the apoM- gene is a ; ; risk factor for genetic susceptibility to CAD and is also associated with TC levelsin < . Han Chinese. . : a . _ Loos",
+    "cer_raw": 0.27807486631016043,
+    "cer_pre": 0.1443850267379679,
+    "conf_raw": 66.91489361702128,
+    "conf_pre": 73.75
+   },
+   "3": {
+    "raw_img": "assets/c2_L3_raw.png",
+    "pre_img": "assets/c2_L3_pre.png",
+    "ocr_raw": "7 esintes oe es oe 3 OS S 2 ea San as PGES Ee ite eel nr seit Saye es ae iy Sapa See Ae\u201d Race SPR OO ee F \u2018 ssi es Nir oa ses ieee Ves oes Vga ao ces eo _ \u2018The present findings suggest that the C allele at nucleotide 778 in the pi guBe | = ge as esis Kea sche lnrsnidbaniness Ree IRE aR et DPE Ec Ey Vee aaa es | Hak factor for genetic susceptibility to CAD and Is also associated wit Telok Nien Ss ratte Be EE oS ioe Cee Nee ee damegda een treet hose ca: _ Men Chinese) oy ko eT a i Z RI ie celemriee Oe Ne ee ac ae",
+    "ocr_pre": "Th present fining mugged! that he Calle t anche 790 ii tisk factor for genetic susceptibility to CAD and is alee asaqeigtn ait yam | Han Chinese. \u2014 : \u201cy ; . a . \u2019 a a a a - . _ 0 a Se",
+    "cer_raw": 1.8556149732620322,
+    "cer_pre": 0.5294117647058824,
+    "conf_raw": 30.24390243902439,
+    "conf_pre": 39.48888888888889
+   }
+  }
+ },
+ {
+  "text": "Among patients with chronic ischemic heart failure, transendocardial injection of autologous BMCs compared with placebo did not improve LVESV, maximal oxygen consumption, or reversibility on SPECT.",
+  "levels": {
+   "0": {
+    "raw_img": "assets/c3_L0_raw.png",
+    "pre_img": "assets/c3_L0_pre.png",
+    "ocr_raw": "Among patients with chronic ischemic heart failure, transendocardial injection of autologous BMCs compared with placebo did not improve LVESV, maximal oxygen consumption, or reversibility on SPECT.",
+    "ocr_pre": "Among patients with chronic ischemic heart failure, transendocardial injection of autologous BMCs compared with placebo did not improve LVESV, maximal oxygen consumption, or reversibility on SPECT.",
+    "cer_raw": 0.0,
+    "cer_pre": 0.0,
+    "conf_raw": 94.65384615384616,
+    "conf_pre": 94.92307692307692
+   },
+   "1": {
+    "raw_img": "assets/c3_L1_raw.png",
+    "pre_img": "assets/c3_L1_pre.png",
+    "ocr_raw": "Among patients with chronic ischemic heart failure, transendocardial injection of autologous BMCs compared with placebo did not improve LVESV, maximal oxygen consumption, or reversibility on SPECT.",
+    "ocr_pre": "Among patients with chronic ischemic heart failure, transendocardial injection of autologous BMCs compared with placebo did not improve LVESV, maximal oxygen consumption, or reversibility on SPECT.",
+    "cer_raw": 0.0,
+    "cer_pre": 0.0,
+    "conf_raw": 95.0,
+    "conf_pre": 94.73076923076923
+   },
+   "2": {
+    "raw_img": "assets/c3_L2_raw.png",
+    "pre_img": "assets/c3_L2_pre.png",
+    "ocr_raw": "Among patients with chronic ischetnic heart failure, transendocardial injectionof 2 autologous. BMCs compared with placebo.did not improve LVESV, maximal oxygen\u201d |. __ ioe ~ \u00a2onsumption, or reversibility on SPECT. Renn Sa ecee ae Soe paras",
+    "ocr_pre": "Among patients with chronic ischemic heart failure, transendocardial injection of . autologous BMCs compared with placebo.did not improve LVESV, maximal oxygen: me, consumption, or reversibility on SPECT. ,",
+    "cer_raw": 0.23857868020304568,
+    "cer_pre": 0.050761421319796954,
+    "conf_raw": 65.42857142857143,
+    "conf_pre": 81.25
+   },
+   "3": {
+    "raw_img": "assets/c3_L3_raw.png",
+    "pre_img": "assets/c3_L3_pre.png",
+    "ocr_raw": "~~ Among pati\u00e9nts with chronic ischeinic heart failure; Uansendocardinl YEHOR SE \u00a9 9 ~ qutologous BMCs compared with placebo did nat improve LVESV. masinal YUE\u201d consumption, creeribiinyen SPECT.",
+    "ocr_pre": "oF ne 7 Pee \u201d Among patients with chronic techemic heart faiure, wrensendibensi a, a autologous BMCs compared. with placebo did net improve LYERV,'@ \u2014 Ce, consumption, or reversibilityon SPECT. re - og. \u2018 woe Rs oe ae re 7 : ote Fs, co we ,",
+    "cer_raw": 0.2182741116751269,
+    "cer_pre": 0.5177664974619289,
+    "conf_raw": 50.535714285714285,
+    "conf_pre": 36.97826086956522
+   }
+  }
+ },
+ {
+  "text": "Intramyocardial delivery of purified bone marrow stem cells together with CABG surgery is safe and provides beneficial effects, though it remains to be seen whether thewe effects produce a lasting clinical advantage.",
+  "levels": {
+   "0": {
+    "raw_img": "assets/c4_L0_raw.png",
+    "pre_img": "assets/c4_L0_pre.png",
+    "ocr_raw": "Intramyocardial delivery of purified bone marrow stem cells together with CABG surgery is safe and provides beneficial effects, though it remains to be seen whether thewe effects produce a lasting clinical advantage.",
+    "ocr_pre": "Intramyocardial delivery of purified bone marrow stem cells together with CABG surgery is safe and provides beneficial effects, though it remains to be seen whether thewe effects produce a lasting clinical advantage.",
+    "cer_raw": 0.0,
+    "cer_pre": 0.0,
+    "conf_raw": 95.625,
+    "conf_pre": 95.15625
+   },
+   "1": {
+    "raw_img": "assets/c4_L1_raw.png",
+    "pre_img": "assets/c4_L1_pre.png",
+    "ocr_raw": "Intramyocardial delivery of purified bone marrow stem cells together with CABG surgery is safe and provides beneficial effects, though it remains to be seen whether thewe effects produce a lasting clinical advantage.",
+    "ocr_pre": "Intramyocardial delivery of purified bone marrow stem cells together with CABG surgery is safe and provides beneficial effects, though it remains to be seen whether thewe effects produce a lasting clinical advantage.",
+    "cer_raw": 0.0,
+    "cer_pre": 0.0,
+    "conf_raw": 95.625,
+    "conf_pre": 95.21875
+   },
+   "2": {
+    "raw_img": "assets/c4_L2_raw.png",
+    "pre_img": "assets/c4_L2_pre.png",
+    "ocr_raw": "Intramyocardial delivery of purified bone marrow stem cells together with CABG surgery us is safe and provides beneficial effects, though it remains to be s\u00e9en whether thewe SR AR ea effects produce a lasting clinical advantage. oe SoG ese eine Bes",
+    "ocr_pre": "Intramyocardial delivery of purified bone marrow stem cells together with CABG surgery is safe and provides beneficial effects, though it remains to be s\u00e9en whether thewe vo effects produce a lasting clinical advantage. . 0 .",
+    "cer_raw": 0.1527777777777778,
+    "cer_pre": 0.046296296296296294,
+    "conf_raw": 75.17073170731707,
+    "conf_pre": 84.05555555555556
+   },
+   "3": {
+    "raw_img": "assets/c4_L3_raw.png",
+    "pre_img": "assets/c4_L3_pre.png",
+    "ocr_raw": "ee ie cnea eum pein rey Ate hoe ener wa Se eR ee rary se aera Intramyoe reltad elivery \u00ab {purified bone inarrow stem cells together with CABG surgery Js sale and provides beneficial effects, though hitremains to be seen. whether thewe |. - eps ESTE i PA Sato BOSS OES CE AR ace eee ee uses Be Daerah. Gis Neel a an Ee arly Ree On na, eae ay \u2018 :",
+    "ocr_pre": ", ; togethe F with CABG surgery | As aii ot perited bose aiarrow mo 10 be 200m _ i coheed M) efipct, though W.res ,",
+    "cer_raw": 0.7916666666666666,
+    "cer_pre": 0.7175925925925926,
+    "conf_raw": 33.19444444444444,
+    "conf_pre": 42.42307692307692
+   }
+  }
+ },
+ {
+  "text": "In summary, patients with a previous MI and chronic heart failure could potentially benefit from isolated CABG (i.e., those who received CABG only) combined with BMMNCs delivered through a graft vessel.",
+  "levels": {
+   "0": {
+    "raw_img": "assets/c5_L0_raw.png",
+    "pre_img": "assets/c5_L0_pre.png",
+    "ocr_raw": "In summary, patients with a previous MI and chronic heart failure could potentially benefit from isolated CABG (i.e., those who received CABG only) combined with BMMNCs delivered through a graft vessel.",
+    "ocr_pre": "In summary, patients with a previous MI and chronic heart failure could potentially benefit from isolated CABG (i.e., those who received CABG only) combined with BMMNCs delivered through a graft vessel.",
+    "cer_raw": 0.0,
+    "cer_pre": 0.0,
+    "conf_raw": 95.0,
+    "conf_pre": 95.19354838709677
+   },
+   "1": {
+    "raw_img": "assets/c5_L1_raw.png",
+    "pre_img": "assets/c5_L1_pre.png",
+    "ocr_raw": "In summary, patients with a previous MI and chronic heart failure could potentially benefit from isolated CABG (i.e., those who received CABG only) combined with BMMNCs delivered through a graft vessel.",
+    "ocr_pre": "In summary, patients with a previous MI and chronic heart failure could potentially benefit from isolated CABG (i.e., those who received CABG only) combined with BMMNCs delivered through a graft vessel.",
+    "cer_raw": 0.0,
+    "cer_pre": 0.0,
+    "conf_raw": 95.16129032258064,
+    "conf_pre": 95.0
+   },
+   "2": {
+    "raw_img": "assets/c5_L2_raw.png",
+    "pre_img": "assets/c5_L2_pre.png",
+    "ocr_raw": "In summary, patients with a previous MI and chronic heart failure could potentially : y ae benefit from isolated CABG (i.e., those who received CABG only). combined with BMMNCs delivered through a graft vessel. = Se rit es Bg =a",
+    "ocr_pre": "In summary, patients with a previous MI and chronic heart failure could potentially . benefit from isolated CABG (i.e., those who received CABG only) combined with BMMNCs | mo delivered through a graft vessel. , a .",
+    "cer_raw": 0.12871287128712872,
+    "cer_pre": 0.06435643564356436,
+    "conf_raw": 74.05,
+    "conf_pre": 84.54054054054055
+   },
+   "3": {
+    "raw_img": "assets/c5_L3_raw.png",
+    "pre_img": "assets/c5_L3_pre.png",
+    "ocr_raw": "(Uae Di are eee a Sadana WET urea Caius peas eps oie NCEE SHINN 21 Ah eset rac WER ATER Ae eek (i Ear tae Penents With previous MI-and chronie heart faiicy could potentially Pe oc soraeed CABG te. those Who received CABG Sai ca ae amieees Metered rook sgrh vend) Combined with BMMNCs :",
+    "ocr_pre": "o's oe: Ee [Wipreviogs Mi aad chronic heert failure could potentially 7 Pees ere Oe theae who recuived CABG ently) combaned with BMMNCs y",
+    "cer_raw": 0.8960396039603961,
+    "cer_pre": 0.46534653465346537,
+    "conf_raw": 32.2,
+    "conf_pre": 52.333333333333336
+   }
+  }
+ }
+]
